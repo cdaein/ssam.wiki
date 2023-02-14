@@ -53,7 +53,3 @@ MP4 encoding is not yet supported. If you have `ffmpeg` installed on your machin
 ```sh
 for i in *.webm; do ffmpeg -i "$i" -c:v libx264 -crf 21 "${i%.*}.mp4"; done
 ```
-
-Next, check out [Keyboard Shortcuts](./keyboard.md).
-
-Or, go back to [Documentation](./index.md).

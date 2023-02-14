@@ -1,14 +1,14 @@
 # Ssam documentation
 
-- [Sketch (Rendering) Modes](./modes.md)
-- [Sketch Props](./props.md)
-- [Sketch Settings](./settings.md)
+- [Sketch (Rendering) Modes](./Sketch-Modes.md)
+- [Sketch Props](./Sketch-Props.md)
+- [Sketch Settings](./Sketch-Settings.md)
 - [Image/Video Exports](./file-exports.md)
-- [Keyboard Shortcuts](./keyboard.md)
-- [Hot Reload](./hot-reload.md)
-- [Git Commit Image Snapshot](./git-snapshot.md)
+- [Keyboard Shortcuts](./Keyboard-Shortcuts.md)
+- [Hot Reload](./Hot-Reload.md)
+- [Git Commit Image Snapshot](./Git-Snapshot.md)
 - [Local Development Environment](./dev-env.md)
-- [Extra Topics](./extra.md)
+- [Extra Topics](./Extra-Topics.md)
 
 ## Basics
 
@@ -59,5 +59,3 @@ ssam(sketch, settings)
 ```
 
 Other than what is introduced in the structure above, Ssam does not assume anything. It is up to you to use it any way you like.
-
-Next, check out [Sketch (Rendering) Modes](./modes.md).

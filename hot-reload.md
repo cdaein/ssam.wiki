@@ -25,7 +25,3 @@ const sketch = () => {
 ```
 
 `wrap.dispose()` stores the current sketch states such as `time`, `playhead` and `frame` right before hot reloading, and `wrap.hotReload()` initializes a new sketch and remove all side effects and any queued animation frame. The new sketch uses the sketch states from before so the change will be applied seamlessly. If you use any side effects yourself such as mouse or keyboard event listeners, make sure to remove them in `wrap.unload()`. Otherwise, those events will continue to be added every hot reload.
-
-Next, check out [Extra Topics](./extra.md)
-
-Or, go back to [Documentation](./index.md).

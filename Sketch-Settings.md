@@ -41,7 +41,3 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 | `frameFormat`  | `"png" \| "jpeg" \| "jpg" \| "webp"` | `"png"`  | Set image export format. To export multiple formats at the same time, use array like `["png", "webp"]`.               |
 | `framesFormat` |          `"webm" \| "gif"`           | `"webm"` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. |
 |   `hotkeys`    |              `boolean`               |  `true`  | Set to `false` to disable keyboard shortcuts                                                                          |
-
-Next, check out [Image/Video Exports](./file-exports.md)
-
-Or, go back to [Documentation](./index.md).
