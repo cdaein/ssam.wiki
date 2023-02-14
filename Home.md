@@ -1,15 +1,3 @@
-# Ssam documentation
-
-- [Sketch (Rendering) Modes](./Sketch-Modes)
-- [Sketch Props](./Sketch-Props)
-- [Sketch Settings](./Sketch-Settings)
-- [Image/Video Exports](./Image-Video-Exports)
-- [Keyboard Shortcuts](./Keyboard-Shortcuts)
-- [Hot Reload](./Hot-Reload)
-- [Git Commit Image Snapshot](./Git-Commit-Image-Snapshot)
-- [Local Development Environment](./dev-env)
-- [Extra Topics](./Extra-Topics)
-
 ## Basics
 
 By running `npm create ssam@latest`, it will set up all the necessary files and Vite bundler setup, using one of the pre-built templates you choose (ex. vanilla, three.js, etc.).
