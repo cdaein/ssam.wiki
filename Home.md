@@ -3,10 +3,10 @@
 - [Sketch (Rendering) Modes](./Sketch-Modes.md)
 - [Sketch Props](./Sketch-Props.md)
 - [Sketch Settings](./Sketch-Settings.md)
-- [Image/Video Exports](./file-exports.md)
+- [Image/Video Exports](./Image-Video-Exports.md)
 - [Keyboard Shortcuts](./Keyboard-Shortcuts.md)
 - [Hot Reload](./Hot-Reload.md)
-- [Git Commit Image Snapshot](./Git-Snapshot.md)
+- [Git Commit Image Snapshot](./Git-Commit-Image-Snapshot.md)
 - [Local Development Environment](./dev-env.md)
 - [Extra Topics](./Extra-Topics.md)
 
