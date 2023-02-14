@@ -1,14 +1,14 @@
 # Ssam documentation
 
-- [Sketch (Rendering) Modes](./Sketch-Modes.md)
-- [Sketch Props](./Sketch-Props.md)
-- [Sketch Settings](./Sketch-Settings.md)
-- [Image/Video Exports](./Image-Video-Exports.md)
-- [Keyboard Shortcuts](./Keyboard-Shortcuts.md)
-- [Hot Reload](./Hot-Reload.md)
-- [Git Commit Image Snapshot](./Git-Commit-Image-Snapshot.md)
-- [Local Development Environment](./dev-env.md)
-- [Extra Topics](./Extra-Topics.md)
+- [Sketch (Rendering) Modes](./Sketch-Modes)
+- [Sketch Props](./Sketch-Props)
+- [Sketch Settings](./Sketch-Settings)
+- [Image/Video Exports](./Image-Video-Exports)
+- [Keyboard Shortcuts](./Keyboard-Shortcuts)
+- [Hot Reload](./Hot-Reload)
+- [Git Commit Image Snapshot](./Git-Commit-Image-Snapshot)
+- [Local Development Environment](./dev-env)
+- [Extra Topics](./Extra-Topics)
 
 ## Basics
 
