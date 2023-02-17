@@ -10,4 +10,8 @@ When you press `Cmd(or Ctrl) + K`, it will commit the current code snapshot to t
 
 > If you want to use this feature, your project folder needs to be a Git repo. You will first need to run `git init` in the Terminal in your project folder.
 
-The Git commit and image snapshot will only work in the development server through Vite. If you want to completely disable this feature, remove `gitSnapshot()` plugin from the Vite config file.
+The Git commit and image snapshot only works in the Vite development server.
+
+## How To Disable
+1. In `vite.config.js/ts` file, remove the plugin `ssamGit()`.
+1. You can also run `npm uninstall vite-plugin-ssam-git`.
