@@ -1,6 +1,6 @@
 # Timelapse Recording
 
-When you create a new Ssam sketch with `npm create ssam@latest`, it comes with the `vite-plugin-ssam-timelapse` plugin set up. The plugin automatically exports a PNG image of the canvas in the background whenever you save the files in `src` directory. After you spend some time with the project, you will see an image sequence generated in the `timelapse` folder. You can then use tools like `ffmpeg` to convert the image sequence to an mp4 video file, which will give you an interesting look at the visual progress of your project.
+When you create a new Ssam sketch with `npm create ssam@latest`, it comes with the `vite-plugin-ssam-timelapse` plugin set up. The plugin automatically exports a PNG image of the canvas in the background whenever you update and save the files in the `src` directory. After you spend some time with the project, you will see an image sequence generated in the `timelapse` folder. You can then use tools like `ffmpeg` to convert the image sequence to an mp4 video file, which will give you an interesting look at the visual progress of your project.
 
 The code below handles the communication between the sketch and the server that generates image files:
 
@@ -24,5 +24,7 @@ ffmpeg -framerate 5 -pattern_type glob -i '*.png' -c:v libx264 -preset slow -crf
 
 ## How to disable
 
-In `vite.config.js/ts` file, remove the plugin `ssamTimelapse()`. In `sketch.js/ts`, delete the `import.meta.hot.on("ssam:timelapse-changed", ..)` function call. You can also `npm uninstall vite-plugin-ssam-timelapse`.
+1. In `vite.config.js/ts` file, remove the plugin `ssamTimelapse()`. 
+1. In `sketch.js/ts`, delete the `import.meta.hot.on("ssam:timelapse-changed", ..)` function call. 
+1. You can also run `npm uninstall vite-plugin-ssam-timelapse`.
 
