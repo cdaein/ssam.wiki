@@ -5,5 +5,6 @@
 - [Keyboard Shortcuts](./Keyboard-Shortcuts)
 - [Hot Reload](./Hot-Reload)
 - [Git Commit Image Snapshot](./Git-Commit-Image-Snapshot)
+- [Timelapse Recording](./Timelapse-Recording)
 - [Local Development Environment](./dev-env)
 - [Extra Topics](./Extra-Topics)
