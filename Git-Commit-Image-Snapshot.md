@@ -8,7 +8,7 @@ Ssam uses [`vite-plugin-ssam-git`](https://github.com/cdaein/vite-plugin-ssam-gi
 
 When you press `Cmd(or Ctrl) + K`, it will commit the current code snapshot to the local git repository and export an image with the commit hash. If you later decide to go back to one of the snapshots, you can use the hash to checkout the commit.
 
-> If you want to use this feature, your project folder needs to be a Git repo. You will first need to run `git init` in the Terminal in your project folder.
+> If the project directory is not already a Git repo. The plugin will run `git init` to set up a new one.
 
 The Git commit and image snapshot only works in the Vite development server.
 
