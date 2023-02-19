@@ -7,7 +7,6 @@ First, you can set the image format in the `settings` object:
 ```js
 const settings = {
   frameFormat: "jpg",
-  // ...
 };
 ```
 
@@ -18,38 +17,52 @@ If you want to export multiple formats at the same time, use an array:
 ```js
 const settings = {
   frameFormat: ["jpg", "png"],
-  // ...
 };
 ```
 
 > ☝️ Note: in the `webgl` or `webgl2` mode, you also need to set `attributes.preserveDrawingBuffer` to `true` in the `settings` object. Otherwise, you will only get a blank image.
 
-### Video/GIF Export
+### Video Export
 
-You can set the video file format in the `settings` object:
+You can set the video file format in the `settings` object. `webm` is the default format:
 
 ```js
 const settings = {
   framesFormat: "webm",
-  // ...
 };
 ```
-
-You can also set it to `"gif"` to export an animated GIF file. The default value for `framesFormat` is `"webm"`.
 
 If you want to export multiple formats at the same time, use an array:
 
 ```js
 const settings = {
   framesFormat: ["gif", "webm"],
-  // ...
 };
 ```
 
-### MP4 Export
+#### MP4 Export
 
-MP4 encoding is not yet supported. If you have `ffmpeg` installed on your machine, you can first render to WebM and then batch convert the WebM videos to MP4s in CLI:
+MP4 encoding is available using [`vite-plugin-ssam-ffmpeg`](https://github.com/cdaein/vite-plugin-ssam-ffmpeg) plugin. This plugin is already set up with `npm create ssam@latest` command. MP4 encoding is only available in the development server due to its dependency on `ffmpeg`.
+
+> ✋ You will need to have `ffmpeg` already installed on your machine.
+
+```js
+const settings = {
+  framesFormat: "mp4",
+};
+```
+
+Alternatively, you can first render to WebM using Ssam, and then batch convert the WebM videos to MP4s in CLI:
 
 ```sh
 for i in *.webm; do ffmpeg -i "$i" -c:v libx264 -crf 18 "${i%.*}.mp4"; done
+```
+
+#### Animated GIF Export
+
+```js
+const settings = {
+  framesFormat: "gif",
+  // ...
+};
 ```

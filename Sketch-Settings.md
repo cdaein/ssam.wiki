@@ -33,11 +33,11 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 
 ### Export Settings
 
-|      name      |                 type                 | default  | description                                                                                                           |
-| :------------: | :----------------------------------: | :------: | --------------------------------------------------------------------------------------------------------------------- |
-|   `filename`   |               `string`               |   `""`   | Set file name for exported file. if not set, it will use the current datetime string                                  |
-|    `prefix`    |               `string`               |   `""`   | Set prefix to filename                                                                                                |
-|    `suffix`    |               `string`               |   `""`   | Set suffix to filename                                                                                                |
-| `frameFormat`  | `"png" \| "jpeg" \| "jpg" \| "webp"` | `"png"`  | Set image export format. To export multiple formats at the same time, use array like `["png", "webp"]`.               |
-| `framesFormat` |          `"webm" \| "gif"`           | `"webm"` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. |
-|   `hotkeys`    |              `boolean`               |  `true`  | Set to `false` to disable keyboard shortcuts                                                                          |
+|      name      |                 type                 | default  | description                                                                                                                                                                  |
+| :------------: | :----------------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   `filename`   |               `string`               |   `""`   | Set file name for exported file. if not set, it will use the current datetime string                                                                                         |
+|    `prefix`    |               `string`               |   `""`   | Set prefix to filename                                                                                                                                                       |
+|    `suffix`    |               `string`               |   `""`   | Set suffix to filename                                                                                                                                                       |
+| `frameFormat`  | `"png" \| "jpeg" \| "jpg" \| "webp"` | `"png"`  | Set image export format. To export multiple formats at the same time, use array like `["png", "webp"]`.                                                                      |
+| `framesFormat` |      `"gif" \| "mp4" \| "webm"`      | `"webm"` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. `"mp4"` is only supported in dev server with `ffmpeg`. |
+|   `hotkeys`    |              `boolean`               |  `true`  | Set to `false` to disable keyboard shortcuts                                                                                                                                 |
