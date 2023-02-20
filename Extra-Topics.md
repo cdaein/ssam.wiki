@@ -46,3 +46,10 @@ const sketch = async ({ wrap }) => {
   };
 };
 ```
+
+## Maintain Random States
+
+TODO
+
+- use seeded random function instead of `Math.random`
+- use the seed as the suffix to a filename
