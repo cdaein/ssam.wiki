@@ -47,6 +47,21 @@ const sketch = async ({ wrap }) => {
 };
 ```
 
+## Multiple Sketches
+
+To create multiple sketches on the same page, you can adjust the sketch settings like below:
+
+```js
+const settings = {
+  centered: false, // disable default css style
+  id: "unique-canvas-id", // provide a unique ID for each canvas
+}
+
+ssam(sketch, settings)
+```
+
+You will also need to update CSS styles in `index.html` to meet your needs.
+
 ## Maintain Random States
 
 TODO
