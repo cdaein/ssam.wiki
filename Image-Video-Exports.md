@@ -24,7 +24,7 @@ const settings = {
 
 ### Video Export
 
-You can set the video file format in the `settings` object. `webm` is the default format:
+You can set the video file format in the `settings` object.
 
 ```js
 const settings = {
