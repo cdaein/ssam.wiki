@@ -1,8 +1,8 @@
 # Timelapse Recording
 
-When you create a new Ssam sketch with `npm create ssam@latest`, it comes with the `vite-plugin-ssam-timelapse` plugin set up. The plugin automatically exports a PNG image of the canvas in the background whenever you update and save the files in the `src` directory. After you spend some time with the project, you will see an image sequence generated in the `timelapse` folder. You can then use tools like `ffmpeg` to convert the image sequence to an mp4 video file, which will give you an interesting look at the visual progress of your project.
+When you create a new Ssam sketch with `npm create ssam@latest`, it comes with the `vite-plugin-ssam-timelapse` plugin. The plugin automatically exports a PNG image of the canvas in the background whenever you update and save the files in the `src` directory. After you spend some time with the project, you will see an image sequence generated in the `timelapse` folder. You can then use tools like `ffmpeg` to convert the image sequence to an mp4 video file, which will give you an interesting look at the visual progress of your project.
 
-The code below handles the communication between the sketch and the server that generates image files:
+Add the code below to your `sketch` function that handles the communication between the sketch and the server that generates image files:
 
 ```js
 import.meta.hot.on("ssam:timelapse-changed", () => {
