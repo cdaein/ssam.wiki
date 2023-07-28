@@ -54,6 +54,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 |  `playhead`   |     `number`      | goes from `0` to `1` over animation duration. If `duration` is not set, it does not update, and will stay at `0`. |
 |   `playFps`   | `number  \| null` | get playback frame rate. If `settings.playFps` is not set, it will return `null`                                  |
 |  `exportFps`  |     `number`      | get export frame rate. If `settings.exportFps` is not set, it defaults to `60`.                                   |
+|  `loopCount`  |     `number`      | counts the current loop count if `settings.numLoops` is set. it defaults to `0`. Use it to add a variation to a sketch while keeping other time variables the same.                                 |
 
 ### Function Props
 
