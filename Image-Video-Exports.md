@@ -22,6 +22,18 @@ const settings = {
 
 > ☝️ Note: in the `webgl` or `webgl2` mode, you also need to set `attributes.preserveDrawingBuffer` to `true` in the `settings` object. Otherwise, you will only get a blank image.
 
+### Image Sequence Export
+
+Currently, Ssam supports PNG image sequence export. Set the format in the `settings.framesFormat`:
+
+```js
+const settings = {
+  framesFormat: ["png"],
+}
+```
+
+For now, PNG sequence export requires FFMPEG to be present on the development environment. Browser-only export is not supported.
+
 ### Video Export
 
 You can set the video file format in the `settings` object.
