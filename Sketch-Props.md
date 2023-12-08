@@ -55,6 +55,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 |   `playFps`   | `number  \| null` | get playback frame rate. If `settings.playFps` is not set, it will return `null`                                  |
 |  `exportFps`  |     `number`      | get export frame rate. If `settings.exportFps` is not set, it defaults to `60`.                                   |
 |  `loopCount`  |     `number`      | counts the current loop count if `settings.numLoops` is set. it defaults to `0`. Use it to add a variation to a sketch while keeping other time variables the same.                                 |
+| `numLoops` | `number` | the number of loops to repeat in the sketch that is defined in `settings` or it may have been updated by `props.update()`. |
 
 ### Function Props
 
