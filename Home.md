@@ -1,6 +1,6 @@
 ## Basics
 
-By running `npm create ssam@latest`, it will set up all the necessary files and Vite bundler setup, using one of the pre-built templates you choose (ex. vanilla, three.js, etc.).
+By running `npm create ssam@latest`, it will set up all the necessary files and the Vite bundler setup, using one of the pre-built templates you choose (ex. vanilla, three.js, etc.).
 
 After the installation, `cd` into the project directory and start the dev server with `npm run dev`.
 
@@ -12,7 +12,7 @@ import { ssam } from "ssam";
 
 ### Ssam Structure
 
-Ssam is a wrapper around your Canvas sketch. It is not a Canvas drawing library or framework. It does not offer any drawing, color or other convenience functions. It, however, setps up a boilerplate code behind the scene to save you time from writing the same code every time.
+Ssam is a wrapper around your canvas sketch. It is not a Canvas drawing library or framework. It does not offer any drawing, color or other convenience functions. It, however, sets up a boilerplate code behind the scene to save you time from writing the same code every time.
 
 The basic structure looks like this:
 
