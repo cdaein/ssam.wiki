@@ -47,4 +47,4 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 
 |      name      |                 type                 | default  | description                                                                                                                                                                  |
 | :------------: | :----------------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   `data`   |               `object`               |   `undefined`   | extra data to pass to the sketch. it is accessible via `props.data`.                                                                                       |
+|   `data`   |               `object`               |   `{}`   | extra data to pass to the sketch. it is accessible via `props.data`.                                                                                       |
