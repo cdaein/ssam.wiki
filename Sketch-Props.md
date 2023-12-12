@@ -66,3 +66,9 @@ Based on which sketch mode you are using, you will have access to either `contex
 | `togglePlay`  | `function` | Call to toggle play and pause.                                                                                                                                                                                                                                                        |
 |   `render`    | `function` | Call to run the code in `wrap.render()` manually. Useful for rendering on-demand when you don't need to run the animation constantly.                                                                                                                                                 |
 |   `update`    | `function` | Update settings or properties. ex. `update({ pixelRatio: 2 })`. Updatable keys are `parent`, `title`, `background`, `dimensions`, `width`, `height`, `pixelRatio`, `pixelated`, `duration`, `numLoops`, `playFps`, `exportFps`, `filename`, `prefix`, `suffix`. |
+
+### Extra Props
+
+|     name      |    type    | description                                                                                                                                                                                                                                                                           |
+| :-----------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `data` | `object` | any data you pass via `settings.data` object is available as a prop.                                                                                                                                                                                                                       |
