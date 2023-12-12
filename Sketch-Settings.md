@@ -42,3 +42,9 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 | `frameFormat`  | `"png" \| "jpeg" \| "jpg" \| "webp"` | `"png"`  | Set image export format. To export multiple formats at the same time, use array like `["png", "webp"]`.                                                                      |
 | `framesFormat` |      `"gif" \| "mp4" \| "webm" \| "png"`      | `[]` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. `"mp4"` and `"png"` are only supported in dev server with `ffmpeg` installed. |
 |   `hotkeys`    |              `boolean`               |  `true`  | Set to `false` to disable keyboard shortcuts                                                                                                                                 |
+
+### Extras
+
+|      name      |                 type                 | default  | description                                                                                                                                                                  |
+| :------------: | :----------------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   `data`   |               `object`               |   `undefined`   | extra data to pass to the sketch. it is accessible via `props.data`.                                                                                       |
