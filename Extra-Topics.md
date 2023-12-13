@@ -80,8 +80,6 @@ If you have multiple sketches within the same `src` folder and want to choose on
 
 ### 1. Manual Import
 
-
-
 ```js
 // src/index.js
 import { sketch as sk1, settings as st1 } from "./sketchbook/sketch1";
@@ -138,6 +136,8 @@ Run the sketch with the CLI command below:
 ```sh
 $ SKETCH=sketch1 npm run dev
 ```
+
+> ✋ Currently, hot reload doesn't work when you import sketch module into another module.
 
 ## Maintain Random States
 
