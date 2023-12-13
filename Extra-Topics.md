@@ -137,8 +137,6 @@ Run the sketch with the CLI command below:
 $ SKETCH=sketch1 npm run dev
 ```
 
-> ✋ Currently, hot reload doesn't work when you import sketch module into another module.
-
 ## Maintain Random States
 
 TODO
