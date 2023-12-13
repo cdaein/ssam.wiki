@@ -17,7 +17,7 @@ You will also need to update CSS styles in `index.html` to meet your needs.
 
 ## Multiple Sketches On The Same Folder
 
-> ✋ Currently, hot reload doesn't work with these multi-sketch methods.
+> ✋ Currently, hot reload doesn't work with the first two methods explained below.
 
 If you have multiple sketches within the same `src` folder and want to choose one of them to load, there are a few strategies. Let's say your project structure is as below:
 
