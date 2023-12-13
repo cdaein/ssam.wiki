@@ -64,6 +64,8 @@ You will also need to update CSS styles in `index.html` to meet your needs.
 
 ## Multiple Sketches On The Same Folder
 
+> ✋ Currently, hot reload doesn't work with these multi-sketch methods.
+
 If you have multiple sketches within the same `src` folder and want to choose one of them to load, there are a few strategies. Let's say your project structure is as below:
 
 ```
@@ -136,12 +138,3 @@ Run the sketch with the CLI command below:
 ```sh
 $ SKETCH=sketch1 npm run dev
 ```
-
-> ✋ Currently, hot reload doesn't work with this method.
-
-## Maintain Random States
-
-TODO
-
-- use seeded random function instead of `Math.random`
-- use the seed as the suffix to a filename
