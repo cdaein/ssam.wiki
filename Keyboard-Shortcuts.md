@@ -10,4 +10,4 @@
 
 If you want to export an image or video in other ways, use the function prop, either `props.exportFrame()` or `props.exportFrames()`. For example, you can set the `settings.hotkeys` to `false` and add an event listener to a different keyboard shortcut.
 
-> ✋ Note that `props.exportFrames()` should only be called once to *start* video recording. Don't call it every frame. If you call it again while recording, it will finish the current recording.
+> ✋ Note that `props.exportFrames()` should only be called once to *start* video recording. Don't call it every frame. If you call it again while recording, it will finish the current recording early.
