@@ -65,7 +65,6 @@ try {
     // defined in env via CLI
     `./sketchbook/${window.SKETCH}.js`
   );
-  ssam(importedModule.sketch, importedModule.settings);
 } catch {
   console.error(`module import error`);
 }
