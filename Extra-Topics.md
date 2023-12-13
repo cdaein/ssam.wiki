@@ -137,6 +137,8 @@ Run the sketch with the CLI command below:
 $ SKETCH=sketch1 npm run dev
 ```
 
+> ✋ Currently, hot reload doesn't work with this method.
+
 ## Maintain Random States
 
 TODO
