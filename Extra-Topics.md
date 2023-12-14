@@ -1,5 +1,3 @@
-# Extra Topics
-
 ## Render-On-Demand
 
 Some sketches may not need to run and update constantly and only need to update based on a condition. In this case, you can use the `render` function prop to render on-demand.
