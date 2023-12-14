@@ -1,5 +1,3 @@
-# Hot Reload
-
 Ssam supports Hot Reloading. Instead of a full page refresh every time you update and save your code, hot reloading applies the updates to the sketch while keeping the current sketch states. This is great for creating animation content as your animation will continue playing when files are saved and updates are applied.
 
 > ⚠️ This feature is still experimental, and the methods introduced below may change in future releases.
