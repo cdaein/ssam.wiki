@@ -1,6 +1,4 @@
-# Image/Video Exports
-
-### Image Export
+## Image Export
 
 First, you can set the image format in the `settings` object:
 
@@ -22,7 +20,7 @@ const settings = {
 
 > ☝️ Note: in the `webgl` or `webgl2` mode, you also need to set `attributes.preserveDrawingBuffer` to `true` in the `settings` object. Otherwise, you will only get a blank image.
 
-### Image Sequence Export
+## Image Sequence Export
 
 Currently, Ssam supports PNG image sequence export. Set the format in the `settings.framesFormat`:
 
@@ -34,7 +32,7 @@ const settings = {
 
 For now, PNG sequence export requires FFMPEG to be present on the development environment. Browser-only export is not supported.
 
-### Video Export
+## Video Export
 
 You can set the video file format in the `settings` object.
 
@@ -52,7 +50,7 @@ const settings = {
 };
 ```
 
-#### MP4 Export
+### MP4 Export
 
 MP4 encoding is available using [`vite-plugin-ssam-ffmpeg`](https://github.com/cdaein/vite-plugin-ssam-ffmpeg) plugin. This plugin is already set up with `npm create ssam@latest` command. MP4 encoding is only available in the development server due to its dependency on `ffmpeg`.
 
@@ -70,7 +68,7 @@ Alternatively, you can first render to WebM using Ssam, and then batch convert t
 for i in *.webm; do ffmpeg -i "$i" -c:v libx264 -crf 18 "${i%.*}.mp4"; done
 ```
 
-#### Animated GIF Export
+### Animated GIF Export
 
 ```js
 const settings = {
