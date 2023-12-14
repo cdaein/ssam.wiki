@@ -1,5 +1,3 @@
-# Sketch Props
-
 Your `sketch` function can use many props that are offered by `ssam`. This will save you time as it includes many common properties for creative coding sketches.
 
 Normally, you will destructure the ones you want to use:
@@ -20,11 +18,11 @@ const sketch = ({ wrap }) => {
 };
 ```
 
-### `wrap` Prop
+## `wrap` Prop
 
 You will use `wrap` object to attach `render` and `resize` methods. That's the only use for now. In the future release, it may provide more features.
 
-### Context Props
+## Context Props
 
 Based on which sketch mode you are using, you will have access to either `context` or `gl` prop.
 
@@ -33,7 +31,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 | `context` |            `CanvasRenderingContext2D`             | available in `2d` mode.                 |
 |   `gl`    | `WebGLRenderingContext \| WebGL2RenderingContext` | available in `webgl` or `webgl2` modes. |
 
-### Canvas Props
+## Canvas Props
 
 |     name     |        type         | description                                                                                       |
 | :----------: | :-----------------: | ------------------------------------------------------------------------------------------------- |
@@ -42,7 +40,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 |   `height`   |      `number`       | get height in `px`. When `scaleContext` is `true`, `canvas.height` is multiplied by `pixelRatio`. |
 | `pixelRatio` |      `number`       | get the pixel ratio you set in `settings`. default: `1`                                           |
 
-### Animation Props
+## Animation Props
 
 |     name      |       type        | description                                                                                                       |
 | :-----------: | :---------------: | ----------------------------------------------------------------------------------------------------------------- |
@@ -57,7 +55,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 |  `loopCount`  |     `number`      | counts the current loop count if `settings.numLoops` is set. it defaults to `0`. Use it to add a variation to a sketch while keeping other time variables the same.                                 |
 | `numLoops` | `number` | the number of loops to repeat in the sketch that is defined in `settings` or it may have been updated by `props.update()`. |
 
-### Function Props
+## Function Props
 
 |     name      |    type    | description                                                                                                                                                                                                                                                                           |
 | :-----------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -67,7 +65,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 |   `render`    | `function` | Call to run the code in `wrap.render()` manually. Useful for rendering on-demand when you don't need to run the animation constantly.                                                                                                                                                 |
 |   `update`    | `function` | Update settings or properties. ex. `update({ pixelRatio: 2 })`. Updatable keys are `parent`, `title`, `background`, `dimensions`, `width`, `height`, `pixelRatio`, `pixelated`, `duration`, `numLoops`, `playFps`, `exportFps`, `filename`, `prefix`, `suffix`. |
 
-### Extra Props
+## Extra Props
 
 |     name      |    type    | description                                                                                                                                                                                                                                                                           |
 | :-----------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
