@@ -2,6 +2,8 @@ Ssam supports Hot Reloading. Instead of a full page refresh every time you updat
 
 > ⚠️ This feature is still experimental, and the methods introduced below may change in future releases.
 
+## How To Enable
+
 To enable hot reloading, update the `sketch` structure as below. If you set up a Ssam sketch with `npm create ssam@latest`, it is already set up for you.
 
 ```js
