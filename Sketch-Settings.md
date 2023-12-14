@@ -1,15 +1,13 @@
-# Sketch Settings
-
 Ssam uses the `settings` object you provide to prepare and set up the canvas. Any undefined settings will use the default values.
 
-### Document Settings
+## Document Settings
 
 |     name     |   type   |  default   | description                                                       |
 | :----------: | :------: | :--------: | ----------------------------------------------------------------- |
 |   `title`    | `string` | `"Sketch"` | Set HTML document title. It is displayed at top of tab or window. |
 | `background` | `string` |  `"#333"`  | Set HTML background color as CSS color string. ex.`#333`, `gray`  |
 
-### Canvas Settings
+## Canvas Settings
 
 |      name      |             type              |                  default                  | description                                                                                                                                              |
 | :------------: | :---------------------------: | :---------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -22,7 +20,7 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 | `scaleContext` |           `boolean`           |                  `true`                   | When true, will scale context so `px` values can work for high pixel ratio.                                                                              |
 |  `pixelated`   |           `boolean`           |                  `false`                  | Pixelate canvas rendering                                                                                                                                |
 
-### Animation Settings
+## Animation Settings
 
 |    name     |   type    |  default   | description                                                                                                                                                   |
 | :---------: | :-------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -32,7 +30,7 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 | `duration`  | `number`  | `Infinity` | Set loop duration in `ms` (ex. `4000` = 4 sec)                                                                                                                |
 | `numLoops`  | `number`  | `1` | Set how many times to loop a sketch. This value is used to determine the video export duration. Track the current loop count with `props.loopCount`.                                                                                                                |
 
-### Export Settings
+## Export Settings
 
 |      name      |                 type                 | default  | description                                                                                                                                                                  |
 | :------------: | :----------------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -43,7 +41,7 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 | `framesFormat` |      `"gif" \| "mp4" \| "webm" \| "png"`      | `[]` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. `"mp4"` and `"png"` are only supported in dev server with `ffmpeg` installed. |
 |   `hotkeys`    |              `boolean`               |  `true`  | Set to `false` to disable keyboard shortcuts                                                                                                                                 |
 
-### Extras
+## Extras
 
 |      name      |                 type                 | default  | description                                                                                                                                                                  |
 | :------------: | :----------------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
