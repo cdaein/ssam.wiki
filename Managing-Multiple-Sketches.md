@@ -1,5 +1,3 @@
-# Managing Multiple Sketch
-
 ## Multiple Sketches On The Same Page
 
 To create multiple sketches on the same page, you can adjust the sketch settings like below:
