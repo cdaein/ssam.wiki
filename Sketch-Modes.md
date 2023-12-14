@@ -1,5 +1,3 @@
-# Sketch (Rendering) Modes
-
 You can set `settings.mode` to `2d`, `webgl` or `webgl2` based on the type of a sketch you are working on. For example, to integrate with Three.js, you will want to use either `webgl` or `webgl2` and supply the canvas to Three.js' renderer.
 
 ```js
