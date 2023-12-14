@@ -1,5 +1,3 @@
-# Git Commit Image Snapshot
-
 Creative coding involves making a lot of small tweaks to the same codebase. Without a system in place, many of the unique and interesting visual outcomes are lost by overwriting the code. You can export images to keep records but it's hard to reproduce the same code. You can use Git to snapshot your code, but it's hard to find a commit when you have hundreds of snapshots.
 
 Ssam uses [`vite-plugin-ssam-git`](https://github.com/cdaein/vite-plugin-ssam-git) to handle both at the same time by committing to Git to save the code snapshot and export an image with the commit hash, thus making it easy to reproduce the exact same code and the outcome. This feature was one of my favorites and most helpful from `canvas-sketch`.
