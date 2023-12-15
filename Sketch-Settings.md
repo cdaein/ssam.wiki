@@ -25,8 +25,8 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 |    name     |   type    |  default   | description                                                                                                                                                   |
 | :---------: | :-------: | :--------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |  `animate`  | `boolean` |   `true`   | Set to `true` for animating. Set to `false` for static sketches or render-on-demand (use with `render` function prop).                                        |
-|  `playFps`  | `number`  |   `null`   | Set frame rate for playback. If not set, will use the current display refresh rate. Most display runs at 60Hz but newer ones may run at 120Hz or even higher. |
-| `exportFps` | `number`  |    `60`    | Set frame rate for video/GIF export. GIF is capped at 50fps.                                                                            |
+|  `playFps`  | `number`  |   `null`   | Set frame rate for playback. If not set, will use the current display refresh rate. Most displays at 60Hz but newer ones at 90, 120Hz or even higher. |
+| `exportFps` | `number`  |    `60`    | Set frame rate for video/GIF export. You can go as high as a format supports (try 120fps with mp4). GIF is capped at 50fps.                                                                            |
 | `duration`  | `number`  | `Infinity` | Set loop duration in `ms` (ex. `4000` = 4 sec)                                                                                                                |
 | `numLoops`  | `number`  | `1` | Set how many times to loop a sketch. This value is used to determine the video export duration. Track the current loop count with `props.loopCount`.                                                                                                                |
 
