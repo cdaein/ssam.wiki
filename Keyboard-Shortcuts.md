@@ -5,7 +5,7 @@
 |     `CMD(or Ctrl) + S`     | Export an image. (PNG by default)                             |
 | `CMD(or Ctrl) + Shift + S` | Export a video (WebM by default).                             |
 |    `CMD(or Ctrl) + K`     | Git commit and export an image snapshot with the commit hash. |
-|    `CMD(or Ctrl) + Shift + K`     | Git commit and export a video with the commit hash. |
+|    `CMD(or Ctrl) + Shift + K`     | Git commit and export an mp4 with the commit hash. |
 |         `Spacebar`         | Pause or resume animation                                     |
 
 If you want to export an image or video in other ways, use the function prop, either `props.exportFrame()` or `props.exportFrames()`. For example, you can set the `settings.hotkeys` to `false` and add an event listener to a different keyboard shortcut.
