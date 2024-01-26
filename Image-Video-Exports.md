@@ -68,6 +68,24 @@ Alternatively, you can first render to WebM using Ssam, and then batch convert t
 for i in *.webm; do ffmpeg -i "$i" -c:v libx264 -crf 18 "${i%.*}.mp4"; done
 ```
 
+### MP4 Export In Browser
+
+If your browser supports WebCodecs API, you can export mp4 in browser without ffmpeg. 
+
+```js
+const settings = {
+  framesFormat: "mp4-browser"
+}
+```
+
+Exporting MP4 in browser is finicky so use with caution and please note that browsers and devices all have a varying degree of WebCodecs support. If you want more customization, you can pass an object to `settings.framesFormat`. This only works for `webm` and `mp4-browser`:
+
+```js
+const settings = {
+  framesFormat: { format: "mp4-browser", codecStrings: ["avc", "avc1.42001f"] }
+}
+```
+
 ### Animated GIF Export
 
 ```js
