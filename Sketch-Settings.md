@@ -38,7 +38,7 @@ Ssam uses the `settings` object you provide to prepare and set up the canvas. An
 |    `prefix`    |               `string`               |   `""`   | Set prefix to filename                                                                                                                                                       |
 |    `suffix`    |               `string`               |   `""`   | Set suffix to filename                                                                                                                                                       |
 | `frameFormat`  | `"png" \| "jpeg" \| "jpg" \| "webp"` | `"png"`  | Set image export format. To export multiple formats at the same time, use array like `["png", "webp"]`.                                                                      |
-| `framesFormat` |      `"gif" \| "mp4" \| "webm" \| "png"`      | `[]` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. `"mp4"` and `"png"` are only supported in dev server with `ffmpeg` installed. |
+| `framesFormat` |      `"gif" \| "mp4" \| "mp4-browser" \| "webm" \| "png"`      | `[]` | Set moving image export format. To export multiple frames formats at the same time, use array like `["webm", "gif"]`. `"mp4"` and `"png"` are only supported in dev server with `ffmpeg` installed. `"mp4-browser"` uses WebCodecs for in-browser encoding. You can also pass `{ format, codecStrings }` for `"webm"` and `"mp4-browser"`. |
 |   `hotkeys`    |              `boolean`               |  `true`  | Set to `false` to disable keyboard shortcuts                                                                                                                                 |
 
 ## Extras
