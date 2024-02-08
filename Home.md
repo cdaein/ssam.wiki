@@ -46,4 +46,4 @@ const settings = {
 ssam(sketch, settings)
 ```
 
-Other than what is introduced in the structure above, Ssam does not assume anything. It is up to you to use it any way you like.
+The rest is up to you to use it any way you like - use as vanilla Canvas or bring in other libraries.
