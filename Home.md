@@ -36,7 +36,7 @@ const settings = {
   mode: "2d",
   dimensions: [800, 600], // comment out for fullscreen sketch
   pixelRatio: window.devicePixelRatio,
-  animate: true // default: true
+  animate: true, // default: true
   duration: 4_000, // in milliseconds
   framesFormat: "webm", // video export format
 }
