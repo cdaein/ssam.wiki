@@ -6,17 +6,16 @@ In the sketch below, we are using `@thi.ng/random` package for the PRNG function
 
 Another bonus of using the seeded PRNG is that when the sketch is hot reloaded, it will maintain all the random states of your sketch seamlessly.
 
-```js
+```typescript
 import { map } from "@daeinc/math";
 import { Smush32 } from "@thi.ng/random";
 import { ssam } from "ssam";
-import type { Sketch, SketchProps, SketchSettings } from "ssam";
+import type { Sketch, SketchSettings } from "ssam";
 
-// const seed = Math.floor(Math.random() * 100000000);
 const seed = 44401566;
 const rnd = new Smush32(seed);
 
-const sketch = ({ wrap, context: ctx, width, height }: SketchProps) => {
+const sketch: Sketch<"2d"> = ({ wrap, context: ctx, width, height }) => {
   if (import.meta.hot) {
     import.meta.hot.dispose(() => wrap.dispose());
     import.meta.hot.accept(() => wrap.hotReload());
@@ -56,5 +55,5 @@ const settings: SketchSettings = {
   suffix: `-${seed}`, // include seed in filename
 };
 
-ssam(sketch as Sketch, settings);
+ssam(sketch, settings);
 ```
