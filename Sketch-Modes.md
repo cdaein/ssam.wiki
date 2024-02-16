@@ -24,8 +24,9 @@ The `context` is a `CanvasRenderingContext2D` object from the vanilla Canvas API
 In TypeScript,
 
 ```ts
-const sketch = ({ wrap, context }: SketchProps) => {
-  wrap.render = ({ width, height }: SketchProps) => {
+// destructured props are automatically inferred by Sketch<Mode>
+const sketch: Sketch<"2d"> = ({ wrap, context }) => {
+  wrap.render = ({ width, height }) => {
     context.clearRect(0, 0, width, height);
     // ...
   };
@@ -57,13 +58,13 @@ const sketch = ({ wrap, gl }) => {
 };
 ```
 
-In TypeScript,
+In TypeScript, use `Sketch<"webgl">` or `Sketch<"webgl2">`:
 
 ```ts
-const sketch = ({ wrap, gl }: WebGLProps) => {
+const sketch: Sketch<"webgl"> = ({ wrap, gl }) => {
   gl.clearColor(1, 1, 1, 1);
 
-  wrap.render = ({ width, height }: WebGLProps) => {
+  wrap.render = ({ width, height }) => {
     // ...
   };
 };
