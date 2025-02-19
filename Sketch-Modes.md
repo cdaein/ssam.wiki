@@ -1,7 +1,8 @@
-You can set `settings.mode` to `2d`, `webgl` or `webgl2` based on the type of a sketch you are working on. For example, to integrate with Three.js, you will want to use either `webgl` or `webgl2` and supply the canvas to Three.js' renderer.
+You can set `settings.mode` to `2d`, `webgl`, `webgl2` or `webgpu` based on the type of a sketch you are working on. For example, to integrate with Three.js, you will want to use either `webgl` or `webgl2` and supply the canvas to Three.js' renderer.
 
 ```js
 const settings = {
+  // choose the sketch mode
   mode: "webgl2",
 };
 ```
@@ -69,3 +70,37 @@ const sketch: Sketch<"webgl"> = ({ wrap, gl }) => {
   };
 };
 ```
+
+## `webgpu`
+
+The `webgpu` mode gives you the `context` prop which is [`GPUCanvasContext`](https://developer.mozilla.org/en-US/docs/Web/API/GPUCanvasContext) object.
+
+```js
+const sketch = async ({ wrap, context }) => {
+  const adapter = await navigator.gpu.requestAdapter();
+  if (!adapter) throw Error("No GPU adapter");
+  const device = await adapter.requestDevice();
+
+  context.configure({
+    device,
+    format: navigator.gpu.getPreferredCanvasFormat(),
+  });
+
+  wrap.render = ({ width, height }) => {
+    // ...
+  };
+};
+```
+
+In TypeScript, use `Sketch<"webgpu">`:
+
+```ts
+const sketch: Sketch<"webgpu"> = async ({ wrap, context }) => {
+  // ...
+
+  wrap.render = ({ width, height }) => {
+    // ...
+  };
+};
+```
+
