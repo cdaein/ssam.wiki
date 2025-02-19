@@ -28,7 +28,7 @@ Based on which sketch mode you are using, you will have access to either `contex
 
 |   name    |                       type                        | description                             |
 | :-------: | :-----------------------------------------------: | --------------------------------------- |
-| `context` |            `CanvasRenderingContext2D`             | available in `2d` mode.                 |
+| `context` |            `CanvasRenderingContext2D \| GPUCanvasContext`             | available in `2d` or `webgpu` mode.                 |
 |   `gl`    | `WebGLRenderingContext \| WebGL2RenderingContext` | available in `webgl` or `webgl2` modes. |
 
 ## Canvas Props
